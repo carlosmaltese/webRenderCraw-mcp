@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "webRenderCraw-mcp": {
+      "type": "stdio",
+      "command": "./.venv/bin/webRenderCraw-mcp",
+      "args": []
+    }
+  }
+}

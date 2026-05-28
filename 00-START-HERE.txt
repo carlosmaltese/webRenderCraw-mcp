@@ -1,0 +1,187 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                  🎉 BIENVENIDO AL INSTALADOR DE webRenderCraw MCP            ║
+║                                                                            ║
+║                    Para Cursor IDE - Web Scraping avanzado                ║
+║                    Creado: 2026-05-05                                     ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+⚡ COMIENZA AQUÍ - 3 PASOS SIMPLES:
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Ejecuta el instalador:
+   
+   cd /Users/cmaltese/claude/webRenderCraw-mcp
+   ./install.sh
+
+2. Espera a que termine (2-5 minutos)
+
+3. Reinicia Cursor IDE (⌘Q y reabre)
+
+✨ ¡Las herramientas aparecerán automáticamente en Cursor Agent!
+
+
+📖 DOCUMENTACIÓN - ELIGE LO QUE NECESITAS:
+═══════════════════════════════════════════════════════════════════════════════
+
+¿Quiero instalar?
+  → Lee: QUICKSTART.md (5 minutos)
+  → O ejecuta: ./install.sh (automático)
+
+¿Quiero saber qué es esto?
+  → Lee: README.md (características y funciones)
+
+¿Quiero instrucciones detalladas?
+  → Lee: INSTALL.md (paso a paso + troubleshooting)
+
+¿Necesito orientarme?
+  → Lee: INDEX.md (índice de todos los archivos)
+
+¿Tengo problemas?
+  → Ejecuta: ./verify.sh (diagnóstico automático)
+
+¿Quiero configuración avanzada?
+  → Lee: MCP_CONFIG_GUIDE.md
+
+
+📦 QUÉ INCLUYE ESTE PAQUETE:
+═══════════════════════════════════════════════════════════════════════════════
+
+✓ 2 instaladores automáticos (Bash + Python)
+✓ 3 herramientas de gestión (verificación, desinstalación, desarrollo)
+✓ 7 guías de documentación completas
+✓ Configuración personalizable
+✓ Soporte multiplataforma (macOS, Linux, Windows)
+
+
+🕷️ LAS 3 HERRAMIENTAS QUE INSTALAS:
+═══════════════════════════════════════════════════════════════════════════════
+
+fetch_page(url)
+  → Obtén cualquier página web como Markdown limpio
+  → Renderizado JavaScript completo
+  
+crawl_docs(url, max_pages=50)
+  → Rastrea sitios de documentación vía sidebar/menú
+  → Perfecto para docs.example.com
+  
+crawl_site(url, max_pages=50)
+  → Explora recursivamente sitios web completos
+  → Mantiene el mismo dominio automáticamente
+
+
+✨ CARACTERÍSTICAS TÉCNICAS:
+═══════════════════════════════════════════════════════════════════════════════
+
+✓ Playwright + Chromium headless
+✓ Renderizado JavaScript (SPA, React, Angular, LWC)
+✓ Limpieza automática de navegación
+✓ Conversión HTML → Markdown de calidad
+✓ Operaciones asincrónicas optimizadas
+✓ Manejo inteligente de errores y timeouts
+
+
+🛠️ ARCHIVOS EN ESTA CARPETA:
+═══════════════════════════════════════════════════════════════════════════════
+
+INSTALACIÓN:
+  • install.sh ..................... Bash automático (RECOMENDADO)
+  • install.py ..................... Python automático (multiplataforma)
+
+GESTIÓN:
+  • verify.sh ...................... Verifica la instalación
+  • uninstall.sh ................... Desinstala completamente
+  • run-dev.py ..................... Ejecuta en modo desarrollo
+
+DOCUMENTACIÓN:
+  • 00-START-HERE.txt .............. Este archivo
+  • INDEX.md ....................... Índice de archivos
+  • QUICKSTART.md .................. Guía rápida (EMPIEZA AQUÍ)
+  • README.md ...................... Documentación completa
+  • INSTALL.md ..................... Guía paso a paso
+  • MCP_CONFIG_GUIDE.md ............ Configuración avanzada
+  • INSTALLATION_SUMMARY.txt ....... Resumen visual
+
+CONFIGURACIÓN:
+  • webRenderCraw-mcp.conf ............ Opciones del MCP
+
+
+🚀 PRÓXIMOS PASOS RECOMENDADOS:
+═══════════════════════════════════════════════════════════════════════════════
+
+Opción A - Rápido (5 minutos):
+  1. Lee: QUICKSTART.md
+  2. Ejecuta: ./install.sh
+  3. Reinicia Cursor IDE
+
+Opción B - Detallado (15 minutos):
+  1. Lee: README.md (características)
+  2. Lee: INSTALL.md (instrucciones)
+  3. Ejecuta: ./install.sh
+  4. Reinicia Cursor IDE
+
+Opción C - Instalación manual:
+  1. cd /Users/cmaltese/claude/webRenderCraw-mcp
+  2. pip install -e .
+  3. python3 -m playwright install chromium
+  4. Configura ~/.cursor/mcp-config.json manualmente
+  5. Reinicia Cursor IDE
+
+
+❓ SOLUCIÓN RÁPIDA:
+═══════════════════════════════════════════════════════════════════════════════
+
+¿Las herramientas no aparecen en Cursor?
+  → Reinicia Cursor completamente (⌘Q + reabre)
+  
+¿"command not found"?
+  → Ejecuta: ./verify.sh (diagnóstico automático)
+  
+¿Otros problemas?
+  → Lee: INSTALL.md - Sección "Solución de Problemas"
+  → O ejecuta: ./verify.sh
+
+
+✅ LO ESPECIAL DE ESTE INSTALADOR:
+═══════════════════════════════════════════════════════════════════════════════
+
+✨ Completamente automático - sin configuración manual
+✨ Detección inteligente de Python y dependencias
+✨ Configura Cursor IDE automáticamente
+✨ Genera backups de configuración existente
+✨ Verifica que todo está bien instalado
+✨ Incluye desinstalador limpio
+✨ Herramientas de diagnóstico incluidas
+✨ Documentación exhaustiva en español
+✨ Listo para compartir/distribuir
+
+
+🎯 INSTALACIÓN EN 1 COMANDO:
+═══════════════════════════════════════════════════════════════════════════════
+
+cd /Users/cmaltese/claude/webRenderCraw-mcp && ./install.sh
+
+¡Eso es todo! El instalador hace el resto automáticamente.
+
+
+📞 SOPORTE:
+═══════════════════════════════════════════════════════════════════════════════
+
+Si tienes preguntas:
+  1. Lee INDEX.md (orientación general)
+  2. Lee QUICKSTART.md (guía rápida)
+  3. Ejecuta ./verify.sh (diagnóstico)
+  4. Lee INSTALL.md (troubleshooting detallado)
+
+
+═════════════════════════════════════════════════════════════════════════════
+
+                         ¡LISTO PARA EMPEZAR! 🚀
+
+      Ejecuta: ./install.sh
+      
+      ¿Dudas? Lee: QUICKSTART.md
+
+═════════════════════════════════════════════════════════════════════════════

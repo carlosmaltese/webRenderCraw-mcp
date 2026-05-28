@@ -1,0 +1,138 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    webRenderCraw MCP - INSTALLATION PACKAGE                     ║
+║                         Installation Summary                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📦 ARCHIVOS CREADOS:
+═══════════════════════════════════════════════════════════════════════════════
+
+✓ install.sh               → Script de instalación Bash (recomendado)
+✓ install.py              → Script de instalación Python (multiplataforma)
+✓ uninstall.sh            → Script de desinstalación
+✓ verify.sh               → Script de verificación y diagnóstico
+✓ run-dev.py              → Script para ejecutar en desarrollo
+✓ README.md               → Documentación principal completa
+✓ INSTALL.md              → Guía detallada de instalación
+✓ INSTALLATION_SUMMARY.txt → Este archivo
+
+
+🚀 INSTALACIÓN RÁPIDA:
+═══════════════════════════════════════════════════════════════════════════════
+
+Opción 1: Bash (Recomendado)
+──────────────────────────
+  cd /Users/cmaltese/claude/webRenderCraw-mcp
+  chmod +x install.sh
+  ./install.sh
+
+Opción 2: Python (Multiplataforma)
+───────────────────────────────────
+  python3 /Users/cmaltese/claude/webRenderCraw-mcp/install.py
+
+Opción 3: Manual
+────────────────
+  cd /Users/cmaltese/claude/webRenderCraw-mcp
+  pip install -e .
+  python3 -m playwright install chromium
+  # Luego configura ~/.cursor/mcp-config.json
+
+
+✨ LO QUE HACE EL INSTALADOR:
+═══════════════════════════════════════════════════════════════════════════════
+
+1. ✓ Verifica Python 3.11+
+2. ✓ Instala el paquete webRenderCraw-mcp
+3. ✓ Descarga navegadores Playwright (Chromium)
+4. ✓ Configura Cursor IDE automáticamente
+5. ✓ Verifica la instalación
+
+
+📋 HERRAMIENTAS DISPONIBLES:
+═══════════════════════════════════════════════════════════════════════════════
+
+• fetch_page(url)
+  └─ Obtén cualquier página web en Markdown limpio
+  
+• crawl_docs(url, max_pages=50)
+  └─ Rastrea sitios de documentación vía sidebar/navegación
+  
+• crawl_site(url, max_pages=50)
+  └─ Explora recursivamente sitios web completos
+
+
+🛠️ COMANDOS DISPONIBLES:
+═══════════════════════════════════════════════════════════════════════════════
+
+# Verificar instalación
+./verify.sh
+
+# Ejecutar en desarrollo
+./run-dev.py
+
+# Desinstalar
+./uninstall.sh
+
+# Ver documentación
+cat README.md
+cat INSTALL.md
+
+
+📁 UBICACIONES IMPORTANTES:
+═══════════════════════════════════════════════════════════════════════════════
+
+Paquete Python:
+  ~/.local/lib/python3.x/site-packages/webrendercraw_mcp/
+
+Comando:
+  ~/.local/bin/webRenderCraw-mcp
+
+Configuración Cursor:
+  ~/.cursor/mcp-config.json
+
+
+✅ PRÓXIMOS PASOS:
+═══════════════════════════════════════════════════════════════════════════════
+
+1. Ejecuta el instalador:
+   ./install.sh
+
+2. Reinicia Cursor IDE completamente
+
+3. Las herramientas estarán disponibles en Cursor Agent
+
+4. ¡Empieza a usar el MCP!
+
+
+❓ ¿PROBLEMAS?
+═══════════════════════════════════════════════════════════════════════════════
+
+→ Ejecuta: ./verify.sh
+  Genera un reporte detallado de la instalación
+
+→ Lee: INSTALL.md
+  Contiene solución de problemas y configuración avanzada
+
+→ Mira los logs en Cursor:
+  View → Output → Cursor Agent
+
+
+📖 DOCUMENTACIÓN:
+═══════════════════════════════════════════════════════════════════════════════
+
+README.md       - Guía completa de uso y características
+INSTALL.md      - Guía detallada de instalación y troubleshooting
+SKILL.md        - Documentación para agentes/skills de Cursor
+
+
+🎉 ¡Listo!
+═══════════════════════════════════════════════════════════════════════════════
+
+Tu MCP está completamente configurado. 
+Ahora puedes:
+
+  1. Instalar: ./install.sh
+  2. Reiniciar: Cierra y reabre Cursor
+  3. Usar: Las herramientas aparecerán automáticamente en Cursor Agent
+
+¡Feliz scraping! 🕷️
+
